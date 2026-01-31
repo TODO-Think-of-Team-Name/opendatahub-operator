@@ -1,0 +1,3 @@
+apiVersion: v2
+# Missing required fields: name and version
+description: Invalid chart

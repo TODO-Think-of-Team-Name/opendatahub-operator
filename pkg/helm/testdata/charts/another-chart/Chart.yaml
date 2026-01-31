@@ -1,0 +1,6 @@
+apiVersion: v2
+name: another-chart
+description: Another sample Helm chart for testing
+type: application
+version: 2.0.0
+appVersion: "2.0"
