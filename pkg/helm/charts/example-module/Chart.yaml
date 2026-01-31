@@ -1,0 +1,13 @@
+apiVersion: v2
+name: example-module
+description: An example Helm chart for ODH modules
+type: application
+version: 1.0.0
+appVersion: "1.0"
+keywords:
+  - opendatahub
+  - example
+home: https://opendatahub.io
+maintainers:
+  - name: OpenDataHub Team
+    email: opendatahub@redhat.com
