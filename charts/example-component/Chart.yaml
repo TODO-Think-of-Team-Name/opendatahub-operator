@@ -1,0 +1,6 @@
+apiVersion: v2
+name: example-component
+version: 1.0.0
+description: An example Helm chart for ODH components
+type: application
+appVersion: "1.0"
