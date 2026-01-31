@@ -1,0 +1,10 @@
+apiVersion: v2
+name: sample-module
+description: A sample ODH module packaged as a Helm chart
+type: application
+version: 1.0.0
+appVersion: "1.0"
+keywords:
+  - opendatahub
+  - machine-learning
+home: https://opendatahub.io
